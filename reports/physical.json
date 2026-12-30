@@ -1,0 +1,11 @@
+{
+  "schematic_sha256": "46671b1e06e3c1480111090f6c6089b19d5702d2fc382df338fc5ea7682109d0",
+  "gds_sha256": "9f1f836cc0e3ebda6fd34e7175de522213121f6d36efab66e31b33f91c2c0d50",
+  "width_um": 414.0,
+  "height_um": 225.0,
+  "drc_rules": 629,
+  "ant_rules": 28,
+  "lvs": "match",
+  "erc": 4,
+  "release": "BLOCKED"
+}
